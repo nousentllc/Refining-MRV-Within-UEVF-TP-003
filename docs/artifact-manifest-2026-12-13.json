@@ -1,0 +1,30 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/Refining-MRV-Within-UEVF-TP-003",
+  "default_branch_commit_before_reconciliation": "464bb1eb76d58033b8fed1d837ab857688d79b04",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [
+    {
+      "path": "Refining_MRV_UEVF.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87860cd27335f79d6ead7f055b4cac0f00071336",
+      "size": 69390,
+      "url": "https://api.github.com/repos/nousentllc/Refining-MRV-Within-UEVF-TP-003/git/blobs/87860cd27335f79d6ead7f055b4cac0f00071336",
+      "ref": "464bb1eb76d58033b8fed1d837ab857688d79b04",
+      "branch": "main"
+    }
+  ],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [],
+  "compilation_gaps": [
+    {
+      "source_path": "Refining_MRV_UEVF.tex",
+      "status": "not_rebuilt",
+      "reason": "!pdfTeX error: pdflatex (file ecit1000): Font ecit1000 at 600 not found",
+      "exit_code": 12
+    }
+  ],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}
